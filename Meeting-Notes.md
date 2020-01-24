@@ -1,5 +1,5 @@
 ## Kickoff Jan 22nd
-- Doing agile but with ->
+- Doing agile with
   - 2 week sprints
   - A hackathon style weekend February 1st and 2nd
   - Retro channel in slack, 15 minute retro?
