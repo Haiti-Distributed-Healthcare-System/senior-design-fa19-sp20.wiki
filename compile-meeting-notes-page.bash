@@ -27,7 +27,7 @@ echo "" >> $meeting_notes_file
 for standup_file in ./standups/*_standup.md; do 
     fname_w_ext=$(basename $standup_file)
     fname_wo_ext=${fname_w_ext%.*}
-    echo "- [${fname_wo_ext}](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/${fname_w_ext})     " >> $meeting_notes_file
+    echo "- [${fname_wo_ext}](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/${fname_wo_ext})     " >> $meeting_notes_file
 done
 
 # back to working dir the user was in
