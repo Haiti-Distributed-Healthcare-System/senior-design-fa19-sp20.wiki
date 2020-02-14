@@ -1,17 +1,9 @@
-## Kickoff Jan 22nd
-- Doing agile with
-  - 2 week sprints
-  - A hackathon style weekend February 1st and 2nd
-  - Retro channel in slack, 15 minute retro?
-  - Standups 11-11:15 MWF
-  - Monday working sessions
-  - Wednesdays working sessions as needed
+# Standups
 
-Action items
-- Script for standup -> wiki (Alex)
-- Get file maker pro laptop (Ben)
 
-Ask hans (Ben)
-- Get january data from hans. Or old data. Data being file maker pro dumps.
-- What devices do they have
-- Can we get a direct contact from CHI Rep
+- [20200122_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200122_standup.md)     
+- [20200131_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200131_standup.md)     
+- [20200205_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200205_standup.md)     
+- [20200210_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200210_standup.md)     
+- [20200212_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200212_standup.md)     
+- [20200214_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/standups/20200214_standup.md)     
