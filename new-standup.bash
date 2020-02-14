@@ -2,16 +2,50 @@
 # Author: "abpwrs"
 # Date: 20200214
 
-# args:
-# 1 --
-# 2 --
-
-#if [[ $# -ne 1 ]]; then
-#    echo "Usage: $0 <param-1> <param-2> ..."
-#    exit
-#fi
-
-
 # script:
 
+pushd $(dirname $0) &> /dev/null
+
+
+standup_file=./standups/$(date +%Y%m%d)_standup.md
+
+cat >$standup_file <<EOF
+# HDHS Standup    
+Date: $(date '+%A %B %d, %Y')      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+## Minutes:
+
+### Alex
+ - 
+
+### Ben
+ - 
+
+### Meghan
+ - 
+
+### Zain
+ - 
+
+
+## TODOs:
+
+### Alex
+ - 
+
+### Ben
+ - 
+
+### Meghan
+ - 
+
+### Zain
+ - 
+
+EOF
+
+popd &> /dev/null
 
