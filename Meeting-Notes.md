@@ -1,3 +1,4 @@
+# [All Meeting Notes](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/All-Notes)
 # Standups
 
 

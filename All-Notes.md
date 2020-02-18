@@ -1,0 +1,210 @@
+# All Meeting Notes
+# Kickoff Jan 22nd
+- Doing agile with
+  - 2 week sprints
+  - A hackathon style weekend February 1st and 2nd
+  - Retro channel in slack, 15 minute retro?
+  - Standups 11-11:15 MWF
+  - Monday working sessions
+  - Wednesdays working sessions as needed
+
+Action items
+- Script for standup -> wiki (Alex)
+- Get file maker pro laptop (Ben)
+
+Ask hans (Ben)
+- Get january data from hans. Or old data. Data being file maker pro dumps.
+- What devices do they have
+- Can we get a direct contact from CHI Rep
+      
+      
+# senior-design-fa19-sp20 Standup           
+Date: Friday January 31, 2020      
+Attendees:        
+Alex, Ben, Meghan, Zain   
+
+## Minutes:    
+BEN: got the pine (suped up rasberry pi that runs on ARM)     
+ZAIN: no update            
+ALEX: reactjs tutorial     
+MEG: docker tutorial       
+
+## TODOs:    
+ALEX: hit up hans for the laptop       
+
+      
+      
+# hdhs Standup    
+Date: Wednesday February 05, 2020    
+Attendees:    
+Alex, Ben, Meghan, Zain
+    
+## Minutes:    
+### Meghan: 
+- started writing out issues
+
+### Ben:
+- Went through epics and drafted out requirements for each epic
+- Deleted Icebox 
+- Epics and issues in order
+- Reached out to a human about caching w/ the PWA
+- diff btwn done and closed
+
+### Zain:
+- started to detail out more issues
+- started document for the bi-weekly meeting
+- BOTTLENECK: getting laptop from prof johnson
+
+### Alex:
+- filled in some of roadmap
+- added initial estimates to each epic
+  
+ 
+ 
+      
+      
+# hdhs Standup    
+Date: Monday February 10, 2020    
+Attendees:    
+Alex, Ben, Meghan, Zain
+    
+## Minutes:    
+    
+MEGHAN:      
+- started working prototyping and laying out the flow of the application
+- laying out use cases and respective requirements
+- BLOCKER: need to come to conclusions on some issues in app flow
+
+ZAIN:     
+- assigned himself to tasks 
+- mainly picked up docker tasks (will meet with ben @ 4:00)
+
+BEN:        
+- did some work on the pine and figuring out what all of the parts are
+- wifi module in box found
+- BLOCKER: docs for the pine says that wifi module isn't supported on certain versions 
+    of linux
+
+ALEX:
+- added CI for testing and lighthouse 
+
+
+## Branch naming convention discussed and we decided on:
+
+| Branch Type | Name |
+| :---------: | :--: |
+| feature | feature/{issuename}_t{issue #} |
+| spikes | spike/{issuename}_t{issue #} |
+| hotfixes | hotfix/{issuename}_t{issue #} |
+| releases | release/v{release version #} |
+
+
+
+## Git Standup Log:    
+     
+#### Ben Mitchinson    
+90c1021 - renamed hdhs dir to pwa (2 days ago) <Ben Mitchinson>     
+8e4f920 - Update README.md (2 days ago) <Ben Mitchinson>     
+    
+#### abpwrs    
+162c1ea - ENH: moving rc file for lighthouse (2 hours ago) <abpwrs>     
+fcf0bef - TEST: trying to get lighthouse github integration to work (2 hours ago) <abpwrs>     
+70ae63a - FIX: dangling comma in json (2 hours ago) <abpwrs>     
+10c6185 - TEST: lighthouse ci (2 hours ago) <abpwrs>     
+5c67902 - FIX: fixing moving into subdirectory (3 hours ago) <abpwrs>     
+6339fad - FIX: running tests in pwa folder instead of project root (3 hours ago) <abpwrs>     
+5140467 - ENH: updating manifest.json (3 hours ago) <abpwrs>     
+3799f98 - FIX: removing excess meta tags from index.html (3 hours ago) <abpwrs>     
+bc7c3c7 - INIT: initializing testing ci (3 hours ago) <abpwrs>     
+38d3172 - ENH: adding different sizes of CHI icons (3 hours ago) <abpwrs>     
+aa92f34 - TEST: adding artifact upload (4 hours ago) <abpwrs>     
+9766520 - FIX: fixing file path to lighthouse config (4 hours ago) <abpwrs>     
+70491d3 - TEST: adding install command (4 hours ago) <abpwrs>     
+b5b62a8 - TEST: fixing build command (4 hours ago) <abpwrs>     
+2e8c68c - TEST: testing ci w/ build command (4 hours ago) <abpwrs>     
+c16cf46 - TEST: testing ci w/ build command (4 hours ago) <abpwrs>     
+ce865ae - TEST: testing lightouse ci (4 hours ago) <abpwrs>     
+01ad430 - ENH: saving intermediate work (6 hours ago) <abpwrs>     
+8bacdcf - INIT: react.ts initialization (4 days ago) <abpwrs>     
+    
+      
+      
+# hdhs Standup    
+Date: Wednesday February 12, 2020    
+Attendees:    
+Alex, Ben, Meghan, Zain  
+    
+## Minutes:    
+BEN: 
+- worked with docker w/ zain 
+- BLOCKED: docker container issue on zain's laptop
+
+ZAIN:
+- met w/ BEN, to work on docker
+- worked further on the above blocker (will address any potential env issues)
+
+MEGHAN:
+- started working on adobe-xd prototype (more tedious than expected)
+- may switch to lower fidelity mock ups?
+
+ALEX:
+- worked on CI
+- Node 8, and 10 can be removed from github actions      
+      
+# hdhs Standup    
+Date: Friday February 14, 2020    
+Attendees:    
+Alexander B. Powers    
+Ben Mitchinson    
+Zain Khan    
+Meghan McLaughlin    
+
+## Minutes:    
+ZAIN:      
+- fixed docker env     
+
+MEGHAN:     
+- working on wireframes       
+
+ALEX:      
+- Reaching out to Hans for CHI 
+- Reaching out to Eric Pahl for HIPAA certification advice
+
+BEN:       
+- Has pine booting up
+- reached out to Grosland for approval of the email account
+      
+      
+# HDHS Standup    
+Date: Monday February 17, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+## Minutes:
+
+### Alex
+ - Met w/ dave w/ zain and we will likely be pursuing PostgreSQL through 
+     Linode or AWS instead of ECS
+ - Worked w/ ben on CHI John's Hopkins Submission
+ - Still need to email humans for CHI 
+
+### Ben
+ - Since fri: corrected docker PR to work 100% of the time 
+ - Pine is working with docker and all the wifi (connects to eduroam)
+ - NO BLOCKERS
+
+### Meghan
+ - Working on wireframes (hi-fi) prototype (data entry side is done need to 
+     work on clinician)
+ - Ready to pick something else up if we are blocked by waiting for a CHI rep
+
+### Zain
+ - Met w/ dave w/ alex
+ - Will be working on dockerizing postgres
+ - Will be focusing more in on either database or react stuff
+
+
+
+      
+      
