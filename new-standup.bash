@@ -31,21 +31,12 @@ Alex, Ben, Meghan, Zain
  - 
 
 
-## TODOs:
-
-### Alex
- - 
-
-### Ben
- - 
-
-### Meghan
- - 
-
-### Zain
- - 
-
 EOF
+
+./compile-meeting-notes-pages.bash
+git add .
+git commit
+git push
 
 popd &> /dev/null
 
