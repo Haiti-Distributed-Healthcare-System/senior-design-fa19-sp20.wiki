@@ -33,6 +33,8 @@ Alex, Ben, Meghan, Zain
 
 EOF
 
+vim $standup_file
+
 ./compile-meeting-notes-pages.bash
 git add .
 git commit
