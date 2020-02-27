@@ -235,5 +235,23 @@ Alex, Ben, Meghan, Zain
  - Dockerized the postgres container
  - Will put out PR soon
 
-      
-      
+# HDHS Standup    
+Date: Wednesday February 26, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain
+
+## Minutes:
+
+### Alex:
+- Investigated PostgreSQL rest shim layer, after documentation the ticket could prolly be completed.
+
+### Ben:
+- Tried NetworkManager for a few hours and found "raspap" at the advice of some developers instead.
+
+### Meghan:
+- Completed react tutorial
+
+### Zain:
+- Put out PR for Dockerizing PostgreSQL alongside the application
+- Action items (react tutorial)
