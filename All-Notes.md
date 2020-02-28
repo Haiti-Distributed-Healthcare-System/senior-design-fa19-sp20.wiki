@@ -235,6 +235,8 @@ Alex, Ben, Meghan, Zain
  - Dockerized the postgres container
  - Will put out PR soon
 
+      
+      
 # HDHS Standup    
 Date: Wednesday February 26, 2020      
 Attendees:     
@@ -255,3 +257,33 @@ Alex, Ben, Meghan, Zain
 ### Zain:
 - Put out PR for Dockerizing PostgreSQL alongside the application
 - Action items (react tutorial)
+      
+      
+# HDHS Standup    
+Date: Friday February 28, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+## Minutes:
+
+### Alex
+ - still strugglin with the fmp->postgresql transfer
+
+### Ben
+ - Got pi working as a hotspot 
+ - troubles with mdns -> URL instead of IP 
+ - goal for monday is to have pi hosting the web app using a battery back
+
+### Meghan
+ - Reviewed zains PR and changed it to map the ports differently so that we 
+     can use datagrip with a postgres container
+ - Review has not been closed as there are no acceptence criteria 
+
+### Zain
+ - Made it half way through the react tutorial was going to finish tutorial
+ - Creating schema to transfer data back and forth
+
+
+      
+      
