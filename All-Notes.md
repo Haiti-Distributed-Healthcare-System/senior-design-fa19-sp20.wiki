@@ -287,3 +287,32 @@ Alex, Ben, Meghan, Zain
 
       
       
+# HDHS Standup    
+Date: Monday March 09, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+## Minutes:
+
+### Alex
+ - Same as Zains
+ - Will schedule meetings with stakeholders
+
+### Ben
+ - Working on login view w/ no functionality (clean up before review)
+ - Did ant design style research
+ - By wednesday will have a login view done
+
+### Meghan
+ - No update since friday presentation
+ - Plan to start building out components 
+
+### Zain
+ - Close to getting file make pro into postgres database
+ - Created intermediate model.json structure
+ - Still working on foreign key initialization
+
+
+      
+      
