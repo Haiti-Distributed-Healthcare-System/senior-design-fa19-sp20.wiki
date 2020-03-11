@@ -313,6 +313,34 @@ Alex, Ben, Meghan, Zain
  - Created intermediate model.json structure
  - Still working on foreign key initialization
 
+# HDHS Standup    
+Date: Monday March 11, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
 
-      
-      
+## Minutes:
+
+### Overall:
+ - Lets make sure we're all using zenhub, especially since we're entering major react stuff.
+ - Have a meeting on friday, lets meet 
+
+### Alex
+ - Same as Zains
+ - Made pretty python classes to make things clean + shiny 
+
+### Ben
+ - Did not finish login PR, made a draft.
+ - Met with Meghan.
+ - Make wrapper ticket
+ - Documented docker external on ticket, closed it.
+ - Started Postgrest in Docker
+
+### Meghan
+ - Met with Ben to ask some react questions
+ - Formed a bunch of issues that make sense within react development -> Issues for many components
+ - Going to work on those clinician component issues
+
+### Zain
+- Creating the schema is done, we can use docker to initialize it in docker
+- Next step is seeding it!
