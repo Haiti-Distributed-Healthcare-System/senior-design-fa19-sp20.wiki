@@ -354,3 +354,28 @@ progress update.
 
       
       
+# HDHS Standup Wednesday March 25, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | reviewed pr, updated prototype wiki | will be working on current 
+tickets building out components | none |
+| Ben | fixed pr, re-did board labels |will label the board and add new 
+issues, and start developing testing of front-end | none |
+| Zain | worked on treatment form | converting work to ant design mobile | |
+| Alex | worked on getting fk relations from psql | will have fk relation 
+extraction done | none |
+
+
+action-items:
+ - approve the contingency plan
+
+
+
+      
+      
