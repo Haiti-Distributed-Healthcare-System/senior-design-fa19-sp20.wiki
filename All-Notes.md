@@ -363,19 +363,32 @@ Alex, Ben, Meghan, Zain
 stand-up:
 | Name | Since last meeting | By next meeting | Blockers? |
 | - | :-: | :-: | -: |
-| Meghan | reviewed pr, updated prototype wiki | will be working on current 
-tickets building out components | none |
-| Ben | fixed pr, re-did board labels |will label the board and add new 
-issues, and start developing testing of front-end | none |
+| Meghan | reviewed pr, updated prototype wiki | will be working on current tickets building out components | none |
+| Ben | fixed pr, re-did board labels |will label the board and add new issues, and start developing testing of front-end | none |
 | Zain | worked on treatment form | converting work to ant design mobile | |
-| Alex | worked on getting fk relations from psql | will have fk relation 
-extraction done | none |
+| Alex | worked on getting fk relations from psql | will have fk relation extraction done | none |
 
 
 action-items:
  - approve the contingency plan
 
+      
+      
+# HDHS Standup Friday March 27, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Meghan, Zain
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Worked on react component from last time | Will work on radio button and numeric keyboard | - |
+| Ben | - | - | - |
+| Zain | Worked on treatment form component | Submit PR for component | Docker issues w/ not detecting docker machines |
+| Alex | Worked on foreign key query (not working as of yet) | Either have fk relations working or hardcode them for CHI data | - |
 
 
+action-items:
+ - Zain and Alex meeting on Sunday (2020/03/29) to work on backend
       
       
