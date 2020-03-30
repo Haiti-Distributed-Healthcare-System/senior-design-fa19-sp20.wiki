@@ -16,3 +16,4 @@
 - [20200323_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/20200323_standup)     
 - [20200325_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/20200325_standup)     
 - [20200327_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/20200327_standup)     
+- [20200330_standup](/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/wiki/20200330_standup)     

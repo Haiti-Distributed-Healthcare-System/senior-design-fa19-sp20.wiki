@@ -392,3 +392,25 @@ action-items:
  - Zain and Alex meeting on Sunday (2020/03/29) to work on backend
       
       
+# HDHS Standup Monday March 30, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Patient info react component building | will continue work on component and reviewing PRs | blocked by adding radio-buttons |
+| Ben | Worked on Github Actions (now completed) | Will add test suite to CI (will have PR out for that) | Lots of school work |
+| Zain | worked on docker issue | get the componenet PR out and review Ben's PR | npm issue with node-sass |
+| Alex | | | - |
+
+meeting-minutes:
+ - use the help channel when possible to improve blocker visibility
+ - feel free to add comments to PRs while doing reviews
+
+action-items:
+ - MEGHAN: add invites for bi-weekly prof. meetings
+
+      
+      
