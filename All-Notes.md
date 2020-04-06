@@ -383,7 +383,7 @@ stand-up:
 | Name | Since last meeting | By next meeting | Blockers? |
 | - | :-: | :-: | -: |
 | Meghan | Worked on react component from last time | Will work on radio button and numeric keyboard | - |
-| Ben | - | - | - |
+| Ben | Tagged the project board / groomed. Added PR + Issue template, why aren't they popping up in zenhub? Put our a large ticket that adds Jest coverage, Cypress integration tests, documentation on how to run tests, PostgREST in the docker compose with swagger attached + more. Look it over! | By next meeting I want github actions working again. | No blockers. |
 | Zain | Worked on treatment form component | Submit PR for component | Docker issues w/ not detecting docker machines |
 | Alex | Worked on foreign key query (not working as of yet) | Either have fk relations working or hardcode them for CHI data | - |
 
@@ -411,6 +411,24 @@ meeting-minutes:
 
 action-items:
  - MEGHAN: add invites for bi-weekly prof. meetings
+
+      
+      
+# HDHS Standup Monday April 06, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Put out PR for small two button component (testing meeting with Ben later today), working on patient info form | PR submitted for smaller component and will work on patient form | - |
+| Ben | updated testing docs w/ commands and their sequence, reviewed Meghan's PR, put out a PR to remove lighthouse from the CI, started on react wrapper ticket(#54) | PR#60 will be merged, and progress on the wrapper |-|
+| Zain | Copying react component over from where it was styled and debugging | have work done on "condensed view" for react component, and backend w/ Alex | - |
+| Alex | N/A | Auto generate SQL scripts to generate fk | ISBI and Homework |
+
+meeting-minutes:
+ - Not bi-weekly meeting this week
 
       
       
