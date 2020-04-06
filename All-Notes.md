@@ -383,7 +383,7 @@ stand-up:
 | Name | Since last meeting | By next meeting | Blockers? |
 | - | :-: | :-: | -: |
 | Meghan | Worked on react component from last time | Will work on radio button and numeric keyboard | - |
-| Ben | - | - | - |
+| Ben | Tagged the project board / groomed. Added PR + Issue template, why aren't they popping up in zenhub? Put our a large ticket that adds Jest coverage, Cypress integration tests, documentation on how to run tests, PostgREST in the docker compose with swagger attached + more. Look it over! | By next meeting I want github actions working again. | No blockers. |
 | Zain | Worked on treatment form component | Submit PR for component | Docker issues w/ not detecting docker machines |
 | Alex | Worked on foreign key query (not working as of yet) | Either have fk relations working or hardcode them for CHI data | - |
 
@@ -403,7 +403,7 @@ stand-up:
 | Meghan | Patient info react component building | will continue work on component and reviewing PRs | blocked by adding radio-buttons |
 | Ben | Worked on Github Actions (now completed) | Will add test suite to CI (will have PR out for that) | Lots of school work |
 | Zain | worked on docker issue | get the componenet PR out and review Ben's PR | npm issue with node-sass |
-| Alex | | | - |
+| Alex | worked on foreign key realtion extraction | hopefully finish foreign key extraction | - |
 
 meeting-minutes:
  - use the help channel when possible to improve blocker visibility
@@ -411,6 +411,22 @@ meeting-minutes:
 
 action-items:
  - MEGHAN: add invites for bi-weekly prof. meetings
+
+      
+      
+# HDHS Standup Wednesday April 01, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Looked at one of the PRs for DB connection | will continue working on component (posted in help-wanted) | the radio-button issue |
+| Ben    | Github actions completed (in current PR) | Answer Meghan's help question, pick up and start a new ticket, will review and potentially update testing documentation | one midterm |
+| Zain   | Also reviewd the same PR as Meghan, just worked on backend stuff with Alex, No major update on component | PR for the react component (hopefully more progres on backend) | not having internet (will have today) |
+| Alex   | FMP foreign key extraction | Auto generate SQL script to apply FK relations | ISBI (virtual conference) |
+
 
       
       
