@@ -480,3 +480,17 @@ meeting-minutes:
 
       
       
+# HDHS Standup Wednesday April 08, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Also paired w/ Ben (same as Zain), figured out some testing for the components | Hope to have form w/ radio button done, also have testing for this one, get document up w/ skeleton of what to fill out  | issue w/ typing|
+| Ben | Merged PR#60, merged lighthouseCI fix, started wrapper component | pair w/ Meghan and finish wrapper componenet | no blockers |
+| Zain | joined working session w/ Meghan & Ben, started working on treatment form (discovered check boxes) | will meet with Alex to work on backend stuff | no blockers |
+| Alex | worked on extracting table relations from field names | Ideally have everyone able to standup a seeded postgres database  | no blockers |
+      
+      
