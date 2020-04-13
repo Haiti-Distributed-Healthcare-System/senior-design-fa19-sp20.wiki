@@ -494,3 +494,44 @@ stand-up:
 | Alex | worked on extracting table relations from field names | Ideally have everyone able to standup a seeded postgres database  | no blockers |
       
       
+# HDHS Standup Friday April 10, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | worked on patient data entry form | will work on adding testing and birth date accessing in form | no blockers |
+| Ben | workedon wrapper | Will clone the meeting notes wiki, will finish wrapper ticket | no blockers |
+| Zain | Completed conversion into postgres with primary keys | make progress on foreign key conversion | thesis draft due tuesday |
+| Alex | same as Zain | will pick up a ticket from the backlog | thesis draft due tuesday |
+
+action-items:
+ - ALEX: create tickets for new route dependencies
+ - Set a time to discuss potentially adding an express API (11:00am sunday (2020/05/12) during sprint planning)
+
+ 
+      
+      
+# HDHS Standup Monday April 13, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Worked on react component (couldn't hear well) | Tests finished, PR merged | -|
+| Ben | - | - | - |
+| Zain | Worked on foreign key relation extraction, started working on report | - | Thesis to start. Due Tomorrow. |
+| Alex | No major updates | Will work on FK extraction (get laptop from Zain) | No major blockers (thesis work)|
+
+meeting-minutes:
+ - 
+
+
+action-items:
+ - 
+      
+      
