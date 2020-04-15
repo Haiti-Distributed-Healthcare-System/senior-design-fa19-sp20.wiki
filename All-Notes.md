@@ -535,3 +535,46 @@ action-items:
  - 
       
       
+# HDHS Standup Wednesday April 15, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | patient info form is ready to be reviewed and merged, reviewed and merged Ben's PR for wrapper | will start work on the next component (diagnosis) | graph algos |
+| Ben    | completed wrapper pr, put out a PR for linting, worked with Meghan on her PR | Help on the report, and clean up old branches, progress on easy-peasy stuff | no blockers |
+| Zain   | no major updates | will work on fk relations with Alex, and the big report due friday | no blockers |
+| Alex   | no major updates | same as Zain, but will focus on the sql transition | no blockers |
+
+meeting-minutes:
+ - Keeping a changelog after this iteration
+ - Need to have a meeting about potential express API (will happen at end of standup friday)
+
+feedback from monday:
+ - are there immediate changes that need to be made?
+ - we should have a meeting to clarify the end goal of the project
+
+Concerns based on feedback from hans:
+ - Concerns about speed at which data can be entered on iPad (tabing through fields) (no next buttons/mouse clicks)
+    - Accesibility tests (being able to tab through the form)
+    - Make sure all inputs are tab-accesible for the form
+ - Need to have stress testing for the PI (limited by the state of the project and COVID19)
+ - Postgres <--> FMP two way conversion was noted as important
+ - Data cleaning of postgres database is important
+    - detail the existing cleaning ticket with sanity checks (gender -> conditions) (age consistencey)
+ - Export to USB (ideally on PI or laptop)
+    - export functionality with multiple components
+ - Live RDS instance instead of S3 backups (not feasible in our time frame)
+ - Need to address the transition plan for the data
+ - Merge database functionality
+
+
+action-items:
+ - Bi-Weekly report due Friday
+ - Large Document due Friday
+
+
+      
+      
