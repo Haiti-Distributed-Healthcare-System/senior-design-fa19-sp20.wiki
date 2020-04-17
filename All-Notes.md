@@ -578,3 +578,26 @@ action-items:
 
       
       
+# HDHS Standup Friday April 17, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | No functionality update, worked on shared document this morning | Will be working on documentation. | no blockers |
+| Ben | No major update | PR out for easy-peasy, finish reviewing Meghan's PR | no blockers |
+| Zain | Met w/ Alex and worked on extracting image data | work on shared document, and fixing slow database conversion  | major slow down in development due to the wait time to convert the database  |
+| Alex | Met w/ Zain  | will be working on report, and search functionality | no blockers |
+
+meeting-minutes:
+ - Add screen shots of webapp to the report
+ - Need to have a discussion about the final presentaion (time constraints and format).
+
+
+action-items:
+ - Meeting tomorrow at noon 
+
+      
+      
