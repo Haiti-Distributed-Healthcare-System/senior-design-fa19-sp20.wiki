@@ -601,3 +601,27 @@ action-items:
 
       
       
+# HDHS Standup Monday April 20, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Looked at PR w/ resolutions, and merged it | diagnosis component | no blockers |
+| Ben    | merged in linting branch, deleted old branches, board grooming, easy-peasy is up on a branch | will have PR out for easy-peasy | no blockers |
+| Zain   | worked on diagnosing the slow docker problem, fk constraints have problems with type consistency | will work on one way conversion with Alex | no blockers |
+| Alex   | PR reviews | will work with Zain on one way conversion, ideally add a  | no blockers |
+
+meeting-minutes:
+ - image extraction api endpoint --> Alex make ticket
+
+
+action-items:
+ - Alex and Zain meet @ 5:00pm today
+ - Alex and Zain update the PR body for FMP -> Postgres
+
+
+      
+      
