@@ -639,3 +639,22 @@ stand-up:
 | Alex   | worked w/ Zain on fmp to postgres | will spike postgres cleaning | no blockers |
       
       
+# HDHS Standup Friday April 24, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | worked on patient info form and is ready for review | will add more test to the form (even though at '100%' coverage) | no blockers |
+| Ben    | Put out easy-peasy PR, has a note to be reviewed | will review meghan's PR, will start working on another ticket | no blockers |
+| Zain   | Worked on treatment form | get PR out for the form, and work with Alex on the backend| no blockers |
+| Alex   | worked on FMP to postgres transition | will have final PR our for FMP to postgres, will work on  | no blockers |
+
+action-items:
+ - TODO: Alex take screenshots of data entry screen
+ - MEETING: sunday at 1:00pm
+
+      
+      
