@@ -677,3 +677,34 @@ action-items:
 
       
       
+# HDHS Standup Wednesday April 29, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan  | pr for diagnosis got merged, and now working on test results form | will continue work on test results, and then content for the final video | no blockers |
+| Ben     | submittied PR | will work on final video | could not find z-index in database  |
+| Zain    | worked on finishing data validation of age | will continue work on component  | no blockers  |
+| Alex    | finished search component, merged fmp->postgres pr | will work on video and look for a ticket to pick up  | no blockers |
+
+      
+      
+# HDHS Standup Friday May 01, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | working on PR | will be adding more tests to conditional rendering | no blockers |
+| Ben    | - | - | - |
+| Zain   | submitted PR for treatment form and data validation | work on video and final report | no blockers |
+| Alex   | - | work on script for video | no blocker |
+
+action-items:
+ - ALEX: approve validation PR      
+      
