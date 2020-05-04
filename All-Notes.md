@@ -708,3 +708,23 @@ stand-up:
 action-items:
  - ALEX: approve validation PR      
       
+# HDHS Standup Monday May 04, 2020      
+Attendees:     
+<!-- Delete anyone not in attendance -->
+Alex, Ben, Meghan, Zain     
+
+stand-up:
+| Name | Since last meeting | By next meeting | Blockers? |
+| - | :-: | :-: | -: |
+| Meghan | Pr out for test results | will merge PR, will work on docs and final video | urine analysis result units |
+| Ben    | addressed all comment on any existing PRs (includes typing) | will add typing for each of meghan/zain's forms (have submission functionality done) | no blockers |
+| Zain   | Two open PRs --> soon to be closed, worked on script | will continue work on video | no blockers |
+| Alex   | reviewed PRs, and started work on script | will work on docs and final video  | no blockers  |
+
+meeting-minutes:
+ - MEGHAN/BEN: potentailly pair on typing of forms
+
+action-items:
+ - ALEX/ZAIN: check database for urine analysis units (name of attribute in slack)
+      
+      
