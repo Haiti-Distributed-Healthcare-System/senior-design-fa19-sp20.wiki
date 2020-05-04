@@ -723,10 +723,16 @@ stand-up:
 
 meeting-minutes:
  - MEGHAN/BEN: potentailly pair on typing of forms
+<<<<<<< HEAD
  - Wednesday morning 
 
 action-items:
  - ALEX/ZAIN: check database for urine analysis units (name of attribute in slack)
  - MEGHAN: send calendar invite for final demo
+=======
+
+action-items:
+ - ALEX/ZAIN: check database for urine analysis units (name of attribute in slack)
+>>>>>>> c0168a4305294a5e17fe5c92cbce8da402409ecf
       
       
